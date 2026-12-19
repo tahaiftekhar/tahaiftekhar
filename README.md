@@ -1,6 +1,6 @@
 ## Taha Iftekhar
 
-Senior software engineer in Arlington, VA. At work I build micro-frontends and server-side rendering in React, TypeScript and Node.js, and LLM features on Amazon Bedrock. On my own time I build tooling for coding agents and Android apps.
+Senior software engineer in Herndon, VA. At work I build micro-frontends and server-side rendering in React, TypeScript and Node.js, and LLM features on Amazon Bedrock. On my own time I build tooling for coding agents and Android apps.
 
 ### Open source
 
